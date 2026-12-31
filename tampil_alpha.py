@@ -1,6 +1,3 @@
-"""Menampilkan alpha-predikat tiap rule aktif pada kasus uji (Tabel 6).
-Nilai diambil dari variabel alpha saat inference() berjalan; kode inferensi tidak diubah.
-Jalankan: python tampil_alpha.py [folder_repo_sugeno]"""
 import sys, os, importlib, linecache
 
 KASUS = [(70, 65, 80, 55), (30, 40, 30, 40), (0, 0, 0, 0), (90, 90, 90, 90)]
