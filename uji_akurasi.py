@@ -1,4 +1,3 @@
-"""Uji tambahan. Jalankan: python uji_akurasi.py <folder_repo_mamdani> <folder_repo_sugeno>"""
 import sys, importlib, random, csv
 
 def muat(path):
